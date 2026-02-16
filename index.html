@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>株式会社無双 | 上場企業向けWeb広告支援</title>
+  <meta name="description" content="株式会社無双は、上場企業に特化したWeb広告支援・デジタルマーケティングカンパニーです。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;600;700;900&family=Noto+Sans+JP:wght@300;400;500;700&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <img src="images/logo-white.png" alt="無双" class="loader-logo-img">
+      </div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#hero" class="header-logo">
+        <img src="images/logo-black.png" alt="無双" class="logo-img logo-img--dark">
+        <img src="images/logo-white.png" alt="無双" class="logo-img logo-img--white">
+        <span class="logo-text">MUSOU Inc.</span>
+      </a>
+      <nav class="header-nav" id="headerNav">
+        <a href="#services" data-nav>Service</a>
+        <a href="#works" data-nav>Works</a>
+        <a href="#company" data-nav>Company</a>
+        <a href="#contact" data-nav class="nav-contact">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <nav class="mobile-nav">
+      <a href="#hero" data-mobile-nav>Top</a>
+      <a href="#services" data-mobile-nav>Service</a>
+      <a href="#works" data-mobile-nav>Works</a>
+      <a href="#company" data-mobile-nav>Company</a>
+      <a href="#contact" data-mobile-nav>Contact</a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <p>株式会社無双</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="hero-brush" id="heroBrush">
+          <img src="images/logo-white.png" alt="" class="hero-brush-img" aria-hidden="true">
+        </div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-logo-area reveal-up">
+          <img src="images/logo-white.png" alt="無双" class="hero-logo-img">
+        </div>
+        <div class="hero-tag reveal-up" style="--d:0.15s">
+          <span class="hero-tag-line"></span>
+          <span>Digital Marketing for Listed Companies</span>
+        </div>
+        <h1 class="hero-title">
+          <span class="reveal-up" style="--d:0.25s">圧倒的な成果で、</span>
+          <span class="reveal-up" style="--d:0.4s">市場を制する。</span>
+        </h1>
+        <p class="hero-desc reveal-up" style="--d:0.55s">
+          上場企業のデジタルマーケティングを、<br>戦略から実行まで一気通貫で支援します。
+        </p>
+        <div class="hero-scroll reveal-up" style="--d:0.8s">
+          <div class="hero-scroll-line"></div>
+          <span>Scroll</span>
+        </div>
+      </div>
+      <div class="hero-side">
+        <div class="hero-side-text">MUSOU Inc. — Digital Marketing Partner</div>
+      </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="philosophy" id="philosophy">
+      <div class="container">
+        <div class="philosophy-inner">
+          <div class="philosophy-label reveal-up">Philosophy</div>
+          <h2 class="philosophy-text reveal-up" style="--d:0.1s">
+            データと創造性の融合で、<br>
+            <em>唯一無二</em>のマーケティングを。
+          </h2>
+          <p class="philosophy-desc reveal-up" style="--d:0.2s">
+            私たちは、上場企業が直面するデジタルマーケティングの課題に対し、<br>
+            高度なデータ分析と洗練されたクリエイティブで応えます。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label reveal-up">Service</span>
+          <h2 class="section-title reveal-up" style="--d:0.1s">事業内容</h2>
+          <p class="section-desc reveal-up" style="--d:0.15s">
+            上場企業に特化した4つのコアサービスで、<br>デジタルマーケティングの全領域をカバーします。
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal-up" style="--d:0s">
+            <div class="service-number">01</div>
+            <div class="service-content">
+              <h3 class="service-title">Web広告運用</h3>
+              <p class="service-en">Ad Operations</p>
+              <p class="service-desc">
+                Google・Meta・Yahoo!をはじめとする主要プラットフォームの広告運用を、
+                専任チームが戦略的に最適化。ROAS最大化を追求します。
+              </p>
+              <ul class="service-list">
+                <li>リスティング広告</li>
+                <li>ディスプレイ広告</li>
+                <li>SNS広告</li>
+                <li>動画広告</li>
+              </ul>
+            </div>
+            <div class="service-line"></div>
+          </article>
+
+          <article class="service-card reveal-up" style="--d:0.1s">
+            <div class="service-number">02</div>
+            <div class="service-content">
+              <h3 class="service-title">戦略立案</h3>
+              <p class="service-en">Strategy Planning</p>
+              <p class="service-desc">
+                市場分析・競合調査に基づく精緻なマーケティング戦略を策定。
+                経営層への報告に耐えうるロジカルな設計を行います。
+              </p>
+              <ul class="service-list">
+                <li>市場・競合分析</li>
+                <li>KPI設計</li>
+                <li>メディアプランニング</li>
+                <li>予算最適配分</li>
+              </ul>
+            </div>
+            <div class="service-line"></div>
+          </article>
+
+          <article class="service-card reveal-up" style="--d:0.2s">
+            <div class="service-number">03</div>
+            <div class="service-content">
+              <h3 class="service-title">データ分析</h3>
+              <p class="service-en">Data Analytics</p>
+              <p class="service-desc">
+                GA4・BigQueryを活用した高度なデータ分析基盤を構築。
+                意思決定を加速するダッシュボードとレポーティングを提供します。
+              </p>
+              <ul class="service-list">
+                <li>アクセス解析</li>
+                <li>アトリビューション分析</li>
+                <li>ダッシュボード構築</li>
+                <li>LTV分析</li>
+              </ul>
+            </div>
+            <div class="service-line"></div>
+          </article>
+
+          <article class="service-card reveal-up" style="--d:0.3s">
+            <div class="service-number">04</div>
+            <div class="service-content">
+              <h3 class="service-title">クリエイティブ制作</h3>
+              <p class="service-en">Creative Production</p>
+              <p class="service-desc">
+                ブランドの世界観を体現する高品質なクリエイティブを制作。
+                データに基づくA/Bテストで継続的に効果を改善します。
+              </p>
+              <ul class="service-list">
+                <li>バナー・LP制作</li>
+                <li>動画クリエイティブ</li>
+                <li>コピーライティング</li>
+                <li>ABテスト設計</li>
+              </ul>
+            </div>
+            <div class="service-line"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Numbers Section -->
+    <section class="numbers">
+      <div class="container">
+        <div class="numbers-grid">
+          <div class="number-item reveal-up" style="--d:0s">
+            <span class="number-value counter" data-target="150">0</span><span class="number-plus">+</span>
+            <span class="number-label">支援企業数</span>
+          </div>
+          <div class="number-item reveal-up" style="--d:0.1s">
+            <span class="number-value counter" data-target="85">0</span><span class="number-unit">%</span>
+            <span class="number-label">上場企業比率</span>
+          </div>
+          <div class="number-item reveal-up" style="--d:0.2s">
+            <span class="number-value counter" data-target="200">0</span><span class="number-unit">%</span>
+            <span class="number-label">平均ROAS改善率</span>
+          </div>
+          <div class="number-item reveal-up" style="--d:0.3s">
+            <span class="number-value counter" data-target="95">0</span><span class="number-unit">%</span>
+            <span class="number-label">継続率</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Works Section -->
+    <section class="works" id="works">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label reveal-up">Works</span>
+          <h2 class="section-title reveal-up" style="--d:0.1s">実績紹介</h2>
+          <p class="section-desc reveal-up" style="--d:0.15s">
+            上場企業を中心に、多数のマーケティング支援実績があります。
+          </p>
+        </div>
+
+        <div class="works-list">
+          <article class="work-item reveal-up" style="--d:0s">
+            <div class="work-meta">
+              <span class="work-category">EC / リテール</span>
+              <span class="work-year">2025</span>
+            </div>
+            <div class="work-main">
+              <h3 class="work-company">東証プライム上場 大手アパレル企業</h3>
+              <p class="work-result">EC売上 <strong>前年比180%</strong> を達成</p>
+              <p class="work-detail">
+                SNS広告とリスティング広告の統合運用により、新規顧客獲得コストを40%削減しながら、
+                EC売上の大幅成長を実現。
+              </p>
+            </div>
+            <div class="work-tags">
+              <span>SNS広告</span><span>リスティング</span><span>データ分析</span>
+            </div>
+          </article>
+
+          <article class="work-item reveal-up" style="--d:0.1s">
+            <div class="work-meta">
+              <span class="work-category">SaaS / IT</span>
+              <span class="work-year">2025</span>
+            </div>
+            <div class="work-main">
+              <h3 class="work-company">東証グロース上場 BtoB SaaS企業</h3>
+              <p class="work-result">リード獲得数 <strong>月間3倍</strong> に増加</p>
+              <p class="work-detail">
+                ターゲティング精度の向上とLP改善により、質の高いリードを安定的に獲得。
+                MQL転換率も大幅に改善。
+              </p>
+            </div>
+            <div class="work-tags">
+              <span>リスティング</span><span>LP制作</span><span>戦略立案</span>
+            </div>
+          </article>
+
+          <article class="work-item reveal-up" style="--d:0.2s">
+            <div class="work-meta">
+              <span class="work-category">金融</span>
+              <span class="work-year">2024</span>
+            </div>
+            <div class="work-main">
+              <h3 class="work-company">東証プライム上場 大手証券会社</h3>
+              <p class="work-result">口座開設数 <strong>前年比250%</strong></p>
+              <p class="work-detail">
+                若年層向けのSNSマーケティング戦略を立案・実行。動画クリエイティブの
+                最適化とリターゲティング施策で高い成果を創出。
+              </p>
+            </div>
+            <div class="work-tags">
+              <span>動画広告</span><span>SNS広告</span><span>クリエイティブ</span>
+            </div>
+          </article>
+
+          <article class="work-item reveal-up" style="--d:0.3s">
+            <div class="work-meta">
+              <span class="work-category">不動産</span>
+              <span class="work-year">2024</span>
+            </div>
+            <div class="work-main">
+              <h3 class="work-company">東証プライム上場 総合不動産企業</h3>
+              <p class="work-result">問い合わせ数 <strong>前年比200%</strong></p>
+              <p class="work-detail">
+                データドリブンなメディアプランニングにより、広告費の最適配分を実現。
+                CPA30%削減と問い合わせ数の倍増を同時達成。
+              </p>
+            </div>
+            <div class="work-tags">
+              <span>戦略立案</span><span>データ分析</span><span>広告運用</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Company Section -->
+    <section class="company" id="company">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label reveal-up">Company</span>
+          <h2 class="section-title reveal-up" style="--d:0.1s">会社概要</h2>
+        </div>
+
+        <div class="company-grid">
+          <div class="company-message reveal-up">
+            <h3>代表メッセージ</h3>
+            <p class="company-message-text">
+              デジタルマーケティングの世界は日々進化しています。
+              私たちは「無双」の名の通り、他に並ぶもののない
+              圧倒的な成果をクライアントに届けることを使命としています。
+            </p>
+            <p class="company-message-text">
+              上場企業に求められる高い水準のガバナンスと透明性を理解し、
+              確かなデータに基づく戦略で、持続的な成長を支援いたします。
+            </p>
+            <div class="company-message-sign">
+              <span class="sign-title">代表取締役</span>
+              <span class="sign-name">無双 太郎</span>
+            </div>
+          </div>
+
+          <div class="company-info reveal-up" style="--d:0.15s">
+            <table class="company-table">
+              <tbody>
+                <tr>
+                  <th>会社名</th>
+                  <td>株式会社無双</td>
+                </tr>
+                <tr>
+                  <th>設立</th>
+                  <td>2019年4月</td>
+                </tr>
+                <tr>
+                  <th>代表取締役</th>
+                  <td>無双 太郎</td>
+                </tr>
+                <tr>
+                  <th>資本金</th>
+                  <td>5,000万円</td>
+                </tr>
+                <tr>
+                  <th>従業員数</th>
+                  <td>85名（2025年12月現在）</td>
+                </tr>
+                <tr>
+                  <th>所在地</th>
+                  <td>〒106-0032<br>東京都港区六本木6丁目10-1<br>六本木ヒルズ森タワー 30F</td>
+                </tr>
+                <tr>
+                  <th>事業内容</th>
+                  <td>Web広告運用<br>マーケティング戦略立案<br>データ分析・BI構築<br>クリエイティブ制作</td>
+                </tr>
+                <tr>
+                  <th>主要取引先</th>
+                  <td>東証プライム・グロース上場企業を中心に150社以上</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-inner">
+          <div class="section-header">
+            <span class="section-label reveal-up">Contact</span>
+            <h2 class="section-title reveal-up" style="--d:0.1s">お問い合わせ</h2>
+            <p class="section-desc reveal-up" style="--d:0.15s">
+              マーケティングに関するご相談は、<br>お気軽にお問い合わせください。
+            </p>
+          </div>
+
+          <form class="contact-form reveal-up" style="--d:0.2s" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="company-name">会社名 <span class="required">必須</span></label>
+                <input type="text" id="company-name" name="company" required>
+              </div>
+              <div class="form-group">
+                <label for="name">お名前 <span class="required">必須</span></label>
+                <input type="text" id="name" name="name" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">メールアドレス <span class="required">必須</span></label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">電話番号</label>
+                <input type="tel" id="phone" name="phone">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service">ご検討中のサービス</label>
+              <select id="service" name="service">
+                <option value="">選択してください</option>
+                <option value="ad">Web広告運用</option>
+                <option value="strategy">戦略立案</option>
+                <option value="analytics">データ分析</option>
+                <option value="creative">クリエイティブ制作</option>
+                <option value="all">包括的なご支援</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">お問い合わせ内容 <span class="required">必須</span></label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">
+              <span>送信する</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="images/logo-white.png" alt="無双" class="footer-logo-img">
+          <span class="footer-company">株式会社無双</span>
+          <p class="footer-address">
+            〒106-0032 東京都港区六本木6丁目10-1<br>
+            六本木ヒルズ森タワー 30F
+          </p>
+        </div>
+        <div class="footer-nav">
+          <div class="footer-nav-group">
+            <h4>Service</h4>
+            <a href="#services">Web広告運用</a>
+            <a href="#services">戦略立案</a>
+            <a href="#services">データ分析</a>
+            <a href="#services">クリエイティブ制作</a>
+          </div>
+          <div class="footer-nav-group">
+            <h4>Company</h4>
+            <a href="#works">実績紹介</a>
+            <a href="#company">会社概要</a>
+            <a href="#contact">お問い合わせ</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 MUSOU Inc. All Rights Reserved.</p>
+        <div class="footer-links">
+          <a href="#">プライバシーポリシー</a>
+          <a href="#">利用規約</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
