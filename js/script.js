@@ -124,10 +124,10 @@
     if (scrollY < vh) {
       const ratio = scrollY / vh;
       if (heroBrush) {
-        heroBrush.style.transform = `translateY(${scrollY * 0.15}px) scale(${1 + ratio * 0.05})`;
+        heroBrush.style.transform = `translateY(${-50 + scrollY * 0.08}%) scale(${1 + ratio * 0.03})`;
       }
       if (heroBrushImg) {
-        heroBrushImg.style.opacity = 0.04 + ratio * 0.03;
+        heroBrushImg.style.opacity = 0.12 + ratio * 0.06;
       }
       if (heroContent) {
         heroContent.style.transform = `translateY(${scrollY * 0.25}px)`;
